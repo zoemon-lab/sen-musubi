@@ -1,0 +1,27 @@
+{
+  "name": "センムスビ｜線で結ぶ問題",
+  "short_name": "センムスビ",
+  "description": "「用語：意味」を並べるだけで、右側をまぜた線結び問題ができます。3列（人物・できごと・年など）にも対応、A・B版、番号やア〜の記号、解答は線を引いた図で印刷。タブレットでは点と点を押してつなぎ、その場で答え合わせできます。",
+  "id": "/sen-musubi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4d7c0f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
